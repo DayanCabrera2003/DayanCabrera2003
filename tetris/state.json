@@ -14,18 +14,19 @@
   "..........",
   "..........",
   "..........",
-  ".L........",
-  "IL..OO....",
-  "IZZZZJOOI.",
-  "J.ZOOTTTII",
-  "IZSSJSS.LI",
-  "J.JJSSTT.I"
+  "..........",
+  "...S......",
+  "...SS.....",
+  ".OOSS.....",
+  ".OOSS..JJ.",
+  "IOOTS.ZJ.."
  ],
  "queue": [
-  "Z"
+  "I",
+  "L"
  ],
- "bags": 2366,
- "pieces": 16560,
- "lines": 6620,
- "piece": "J"
+ "bags": 2379,
+ "pieces": 16650,
+ "lines": 6658,
+ "piece": "T"
 }
