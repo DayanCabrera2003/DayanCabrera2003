@@ -5,7 +5,7 @@
 <h1 align="center">Dayan Cabrera Corvo</h1>
 
 <!-- STATUS:START -->
-<p align="center"><sub>Asleep · 02:00 in Havana</sub></p>
+<p align="center"><sub>Asleep · 00:39 in Havana</sub></p>
 <!-- STATUS:END -->
 
 <p align="center">
