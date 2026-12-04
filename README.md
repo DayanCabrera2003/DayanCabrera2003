@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <a href="https://dayancabrera2003.github.io/">Portfolio</a> ·
-  <a href="https://dayancabrera2003.github.io/assets/Dayan_Cabrera_Corvo_CV.pdf">CV</a> ·
+  <a href="https://dayancabrera.vercel.app/">Portfolio</a> ·
+  <a href="https://dayancabrera.vercel.app/assets/Dayan_Cabrera_Corvo_CV.pdf">CV</a> ·
   <a href="mailto:dayancorvo@gmail.com">dayancorvo@gmail.com</a>
 </p>
 
